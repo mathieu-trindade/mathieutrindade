@@ -51,24 +51,6 @@ I enjoy solving complex problems, exploring new technologies, and continuously i
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mathieutrindade&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="Mathieu's GitHub Stats"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathieutrindade&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Mathieutrindade&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
 ## 🌐 Let's Connect!
 
 I'm always interested in connecting with other developers, sharing ideas, and discovering interesting projects.
